@@ -7,66 +7,66 @@ team_id,team,player,nba,pos,slot,injury,gp,avg,mpg,l7_gp,l7_avg,l15_gp,l15_avg,l
 1,You Got Serbed,Pascal Siakam,IND,PF,F,ACTIVE,32,35.3,31.4,3,30.3,7,30.4,12,33.0,99.1,3149673
 1,You Got Serbed,Kevin Durant,HOU,SF/PF,SF,ACTIVE,32,35.0,33.3,2,27.0,5,30.4,10,34.7,99.9,3202
 1,You Got Serbed,Onyeka Okongwu,ATL,C,BE,ACTIVE,33,33.7,30.4,4,33.2,8,37.8,13,36.4,88.2,4431680
-1,You Got Serbed,Cam Spencer,MEM,PG/SG,BE,ACTIVE,35,33.3,26.8,3,37.7,7,38.6,13,39.2,74.6,4433083
-1,You Got Serbed,Derrick White,BOS,PG/SG,PG,ACTIVE,31,31.3,30.4,3,26.3,6,34.0,11,36.1,93.7,3078576
-1,You Got Serbed,Josh Giddey,CHI,PG/SG,BE,ACTIVE,31,31.3,28.5,3,28.3,7,30.0,12,30.8,93.3,4871145
-1,You Got Serbed,Jalen Duren,DET,C,C,ACTIVE,4,27.0,17.8,1,23.0,1,23.0,2,22.5,87.7,4433621
+1,You Got Serbed,Cam Spencer,MEM,PG/SG,BE,ACTIVE,35,33.3,26.8,3,37.7,7,38.6,13,39.2,74.5,4433083
+1,You Got Serbed,Derrick White,BOS,PG/SG,PG,ACTIVE,31,31.3,30.4,3,26.3,6,34.0,11,36.1,93.8,3078576
+1,You Got Serbed,Josh Giddey,CHI,PG/SG,BE,DAY_TO_DAY,31,31.3,28.5,3,28.3,7,30.0,12,30.8,93.2,4871145
+1,You Got Serbed,Jalen Duren,DET,C,C,ACTIVE,4,27.0,17.8,1,23.0,1,23.0,2,22.5,87.9,4433621
 1,You Got Serbed,Brandon Ingram,LAC,SF/PF,PF,ACTIVE,16,24.9,29.7,3,18.0,7,18.0,11,22.8,71.2,3913176
 2,Siward’s super team ,Scottie Barnes,TOR,SG/SF,G,OUT,20,50.8,35.0,0,0,0,0,5,53.8,99.3,4433134
 2,Siward’s super team ,Cade Cunningham,DET,PG,IR,OUT,15,47.9,34.9,0,0,0,0,0,0,99.1,4432166
 2,Siward’s super team ,Stephen Curry,GSW,PG,UTIL,DAY_TO_DAY,19,45.5,28.6,2,37.0,5,43.2,9,47.0,99.4,3975
 2,Siward’s super team ,Franz Wagner,ORL,SF/PF,F,OUT,23,44.8,35.6,0,0,0,0,4,43.2,95.9,4566434
 2,Siward’s super team ,Evan Mobley,CLE,PF/C,C,ACTIVE,23,35.9,32.6,3,48.7,7,36.4,11,34.9,96.4,4432158
-2,Siward’s super team ,Immanuel Quickley,TOR,PG/SG,PG,DAY_TO_DAY,29,35.6,32.2,2,40.0,6,40.3,11,34.3,84.0,4395724
-2,Siward’s super team ,Brandin Podziemski,GSW,PG/SG,UTIL,OUT,32,33.2,33.3,4,32.2,8,35.0,13,35.8,81.3,4709138
+2,Siward’s super team ,Immanuel Quickley,TOR,PG/SG,PG,ACTIVE,29,35.6,32.2,2,40.0,6,40.3,11,34.3,84.0,4395724
+2,Siward’s super team ,Brandin Podziemski,GSW,PG/SG,UTIL,OUT,32,33.2,33.3,4,32.2,8,35.0,13,35.8,80.8,4709138
 2,Siward’s super team ,Zach LaVine,SAC,SG/SF,UTIL,ACTIVE,25,32.0,31.7,3,28.3,7,30.7,9,31.9,77.8,3064440
-2,Siward’s super team ,Trey Murphy III,BKN,SG/SF,BE,ACTIVE,25,31.3,32.7,4,29.2,7,30.0,12,28.9,82.8,4397688
-2,Siward’s super team ,Collin Murray-Boyles,TOR,PF,PF,ACTIVE,27,30.5,25.1,3,37.7,7,49.1,9,43.8,60.1,5093267
-2,Siward’s super team ,Jrue Holiday,POR,PG/SG,BE,ACTIVE,28,30.1,28.7,3,35.7,6,33.7,7,30.7,50.6,3995
-2,Siward’s super team ,Isaiah Hartenstein,OKC,C,BE,ACTIVE,31,29.8,27.5,3,34.0,7,35.4,10,32.0,59.6,4222252
-2,Siward’s super team ,AJ Dybantsa,WAS,SF,SF,ACTIVE,30,28.9,34.3,3,26.3,7,28.4,13,29.2,88.3,5142718
-2,Siward’s super team ,Devin Vassell,SAS,SG/SF,SG,ACTIVE,33,28.9,31.5,4,31.2,7,28.4,13,29.5,58.7,4395630
+2,Siward’s super team ,Trey Murphy III,BKN,SG/SF,BE,ACTIVE,25,31.3,32.7,4,29.2,7,30.0,12,28.9,82.7,4397688
+2,Siward’s super team ,Collin Murray-Boyles,TOR,PF,PF,ACTIVE,27,30.5,25.1,3,37.7,7,49.1,9,43.8,60.6,5093267
+2,Siward’s super team ,Jrue Holiday,POR,PG/SG,BE,ACTIVE,28,30.1,28.7,3,35.7,6,33.7,7,30.7,50.7,3995
+2,Siward’s super team ,Isaiah Hartenstein,OKC,C,BE,ACTIVE,31,29.8,27.5,3,34.0,7,35.4,10,32.0,59.3,4222252
+2,Siward’s super team ,AJ Dybantsa,WAS,SF,SF,ACTIVE,31,28.9,34.0,4,26.8,8,28.4,14,29.1,88.3,5142718
+2,Siward’s super team ,Devin Vassell,SAS,SG/SF,SG,ACTIVE,34,28.9,31.3,5,30.2,8,28.1,14,29.2,59.4,4395630
 3,Newman,Giannis Antetokounmpo,MIA,PF/C,F,ACTIVE,32,51.9,32.0,4,34.0,8,46.6,13,48.3,99.9,3032977
 3,Newman,Jamal Murray,DEN,PG,UTIL,ACTIVE,31,49.0,35.8,4,50.8,8,53.1,13,50.8,99.8,3936299
-3,Newman,Anthony Davis,GSW,PF/C,PF,ACTIVE,27,48.0,34.6,1,35.0,3,47.7,9,51.2,99.6,6583
-3,Newman,Jayson Tatum,BOS,SF/PF,SF,DAY_TO_DAY,30,46.8,35.0,3,49.3,6,49.5,11,49.5,99.9,4065648
+3,Newman,Anthony Davis,GSW,PF/C,PF,ACTIVE,27,48.0,34.6,1,35.0,3,47.7,9,51.2,99.7,6583
+3,Newman,Jayson Tatum,BOS,SF/PF,SF,OUT,30,46.8,35.0,3,49.3,6,49.5,11,49.5,99.9,4065648
 3,Newman,Deni Avdija,POR,SF/PF,UTIL,ACTIVE,31,40.2,33.7,3,32.3,7,33.1,12,37.8,99.3,4683021
-3,Newman,Stephon Castle,SAS,PG/SG,PG,ACTIVE,35,38.1,31.5,4,40.8,8,39.0,13,39.7,98.7,4845367
+3,Newman,Stephon Castle,SAS,PG/SG,PG,OUT,35,38.1,31.5,4,40.8,8,39.0,13,39.7,98.7,4845367
 3,Newman,Joel Embiid,PHI,C,C,ACTIVE,23,36.5,31.6,2,26.5,3,32.3,7,37.6,94.7,3059318
 3,Newman,Donovan Clingan,POR,C,BE,ACTIVE,33,35.6,27.2,3,44.3,7,36.1,12,33.2,89.8,5105565
 3,Newman,Keyonte George,UTA,PG/SG,G,ACTIVE,33,35.2,34.3,3,33.7,6,36.0,12,34.5,92.3,4433627
 3,Newman,Ayo Dosunmu,MIN,PG/SG,BE,ACTIVE,35,33.7,33.2,4,34.8,7,30.7,13,31.4,88.1,4397002
 3,Newman,Tyler Herro,MIL,PG/SG,SG,ACTIVE,29,32.6,31.8,3,25.3,3,25.3,9,24.2,92.1,4395725
 3,Newman,Day'Ron Sharpe,BKN,C,BE,ACTIVE,33,31.2,26.0,4,31.5,7,29.0,13,31.1,54.4,4432194
-3,Newman,Neemias Queta,BOS,C,UTIL,ACTIVE,30,26.7,23.6,3,34.0,5,30.6,10,30.8,34.3,4397424
+3,Newman,Neemias Queta,BOS,C,UTIL,ACTIVE,30,26.7,23.6,3,34.0,5,30.6,10,30.8,34.9,4397424
 3,Newman,Kon Knueppel,CHA,SG/SF,IR,OUT,1,-2.0,6.0,0,0,0,0,0,0,74.7,5061575
 4,Dylan's Daring Team,Luka Doncic,LAL,PG,UTIL,ACTIVE,27,59.1,35.9,2,67.5,5,60.6,8,61.4,99.9,3945274
-4,Dylan's Daring Team,Paolo Banchero,ORL,SF/PF,IR,OUT,2,45.0,33.5,0,0,0,0,0,0,92.7,4432573
+4,Dylan's Daring Team,Paolo Banchero,ORL,SF/PF,IR,OUT,2,45.0,33.5,0,0,0,0,0,0,92.6,4432573
 4,Dylan's Daring Team,Tyrese Haliburton,IND,PG/SG,UTIL,OUT,8,43.2,26.8,0,0,0,0,3,38.3,95.9,4396993
-4,Dylan's Daring Team,Jalen Johnson,ATL,PF,F,OUT,21,38.2,33.0,0,0,0,0,4,23.5,98.1,4701230
-4,Dylan's Daring Team,Ausar Thompson,DET,SF/PF,PF,ACTIVE,32,37.6,29.6,3,38.7,7,38.7,13,40.1,91.8,4684742
-4,Dylan's Daring Team,Ty Jerome,MEM,PG/SG,BE,OUT,19,35.4,29.2,0,0,0,0,2,27.0,84.7,4065733
-4,Dylan's Daring Team,Kyshawn George,WAS,SG/SF,SG,OUT,31,34.9,33.8,0,0,4,34.0,10,36.0,83.6,5174563
+4,Dylan's Daring Team,Jalen Johnson,ATL,PF,F,OUT,21,38.2,33.0,0,0,0,0,4,23.5,98.0,4701230
+4,Dylan's Daring Team,Ausar Thompson,DET,SF/PF,PF,ACTIVE,32,37.6,29.6,3,38.7,7,38.7,13,40.1,91.9,4684742
+4,Dylan's Daring Team,Ty Jerome,MEM,PG/SG,BE,OUT,19,35.4,29.2,0,0,0,0,2,27.0,84.6,4065733
+4,Dylan's Daring Team,Kyshawn George,WAS,SG/SF,SG,OUT,31,34.9,33.8,0,0,4,34.0,10,36.0,83.4,5174563
 4,Dylan's Daring Team,Jaylen Brown,PHI,SG/SF,SF,ACTIVE,22,34.7,32.5,3,34.3,6,30.0,6,30.0,98.7,3917376
-4,Dylan's Daring Team,VJ Edgecombe,PHI,SG,G,DAY_TO_DAY,33,33.6,33.9,4,39.2,7,33.6,12,32.0,92.7,5124612
-4,Dylan's Daring Team,Darius Garland,LAC,PG,UTIL,ACTIVE,29,31.8,31.2,1,36.0,4,30.0,9,29.8,89.6,4396907
-4,Dylan's Daring Team,OG Anunoby,NYK,SF/PF,BE,DAY_TO_DAY,27,30.2,33.5,3,34.3,6,25.8,10,31.7,83.9,3934719
-4,Dylan's Daring Team,Kel'el Ware,MIL,C,C,ACTIVE,35,29.2,24.3,3,39.3,7,40.6,13,36.0,73.2,5105623
-4,Dylan's Daring Team,Jalen Suggs,ORL,PG/SG,PG,ACTIVE,25,28.5,29.1,4,24.2,8,35.8,14,32.1,44.5,4432165
-4,Dylan's Daring Team,Aaron Nesmith,IND,SG/SF,BE,ACTIVE,30,24.0,29.1,3,30.7,7,33.3,12,31.8,17.4,4396909
+4,Dylan's Daring Team,VJ Edgecombe,PHI,SG,G,OUT,33,33.6,33.9,4,39.2,7,33.6,12,32.0,92.6,5124612
+4,Dylan's Daring Team,Darius Garland,LAC,PG,UTIL,OUT,29,31.8,31.2,1,36.0,4,30.0,9,29.8,89.4,4396907
+4,Dylan's Daring Team,OG Anunoby,NYK,SF/PF,BE,DAY_TO_DAY,27,30.2,33.5,3,34.3,6,25.8,10,31.7,83.7,3934719
+4,Dylan's Daring Team,Kel'el Ware,MIL,C,C,ACTIVE,35,29.2,24.3,3,39.3,7,40.6,13,36.0,73.7,5105623
+4,Dylan's Daring Team,Jalen Suggs,ORL,PG/SG,PG,ACTIVE,25,28.5,29.1,4,24.2,8,35.8,14,32.1,44.8,4432165
+4,Dylan's Daring Team,Aaron Nesmith,IND,SG/SF,BE,ACTIVE,30,24.0,29.1,3,30.7,7,33.3,12,31.8,17.1,4396909
 5,Ben's Best Crew,Karl-Anthony Towns,NYK,C,C,ACTIVE,32,46.5,33.2,4,48.5,7,50.1,12,46.7,99.9,3136195
 5,Ben's Best Crew,Tyrese Maxey,PHI,PG/SG,G,ACTIVE,33,43.0,34.9,4,62.2,7,49.3,12,44.8,99.9,4431678
 5,Ben's Best Crew,Zion Williamson,NOP,PF/C,F,DAY_TO_DAY,31,38.3,33.7,3,23.7,6,24.0,12,35.1,98.1,4395628
-5,Ben's Best Crew,Trae Young,WAS,PG,PG,ACTIVE,34,36.7,34.0,3,44.0,7,36.7,13,36.9,99.2,4277905
 5,Ben's Best Crew,Davion Mitchell,MIA,PG,UTIL,ACTIVE,33,36.5,34.7,4,27.2,7,27.9,13,30.7,89.2,4278053
-5,Ben's Best Crew,Kyrie Irving,DAL,PG,UTIL,OUT,20,35.6,30.8,0,0,0,0,4,27.5,92.7,6442
-5,Ben's Best Crew,Miles Bridges,PHX,SF/PF,BE,ACTIVE,34,32.6,30.6,4,40.2,8,34.9,14,32.9,86.0,4066383
+5,Ben's Best Crew,Trae Young,WAS,PG,PG,ACTIVE,35,36.3,33.7,4,39.2,8,35.2,14,36.1,99.2,4277905
+5,Ben's Best Crew,Kyrie Irving,DAL,PG,UTIL,OUT,20,35.6,30.8,0,0,0,0,4,27.5,92.6,6442
+5,Ben's Best Crew,Miles Bridges,PHX,SF/PF,BE,ACTIVE,34,32.6,30.6,4,40.2,8,34.9,14,32.9,85.9,4066383
 5,Ben's Best Crew,Ja Morant,POR,PG,UTIL,ACTIVE,17,32.4,30.8,3,35.7,6,38.8,11,32.9,88.6,4279888
-5,Ben's Best Crew,Michael Porter Jr.,NOP,SF/PF,BE,DAY_TO_DAY,31,31.9,32.9,2,23.0,6,24.7,12,31.3,94.6,4278104
-5,Ben's Best Crew,Lauri Markkanen,UTA,SF/PF,SF,ACTIVE,18,31.9,31.8,3,42.3,6,40.7,10,32.9,84.8,4066336
-5,Ben's Best Crew,Fred VanVleet,HOU,PG/SG,SG,ACTIVE,27,30.9,29.6,2,16.5,5,25.0,9,27.4,72.8,2991230
-5,Ben's Best Crew,Aday Mara,OKC,C,BE,ACTIVE,29,29.6,24.7,4,26.2,8,31.9,13,34.2,51.5,5174983
-5,Ben's Best Crew,Ace Bailey,UTA,SF/PF,PF,OUT,34,29.3,30.8,3,28.7,6,33.7,12,31.6,71.7,4873138
+5,Ben's Best Crew,Michael Porter Jr.,NOP,SF/PF,BE,DAY_TO_DAY,31,31.9,32.9,2,23.0,6,24.7,12,31.3,94.4,4278104
+5,Ben's Best Crew,Lauri Markkanen,UTA,SF/PF,SF,ACTIVE,18,31.9,31.8,3,42.3,6,40.7,10,32.9,85.0,4066336
+5,Ben's Best Crew,Fred VanVleet,HOU,PG/SG,SG,ACTIVE,27,30.9,29.6,2,16.5,5,25.0,9,27.4,73.0,2991230
+5,Ben's Best Crew,Aday Mara,OKC,C,BE,ACTIVE,29,29.6,24.7,4,26.2,8,31.9,13,34.2,50.9,5174983
+5,Ben's Best Crew,Ace Bailey,UTA,SF/PF,PF,OUT,34,29.3,30.8,3,28.7,6,33.7,12,31.6,71.1,4873138
 6,Patrick's Perfect Team,Anthony Edwards,MIN,SG/SF,IR,OUT,4,51.2,33.8,0,0,0,0,0,0,98.7,4594268
 6,Patrick's Perfect Team,Alperen Sengun,HOU,C,C,ACTIVE,30,48.3,33.6,3,47.3,6,49.5,10,49.2,99.7,4871144
 6,Patrick's Perfect Team,LeBron James,PHI,SF/PF,PF,ACTIVE,25,41.1,32.4,2,52.0,4,51.0,8,42.5,99.2,1966
@@ -74,37 +74,37 @@ team_id,team,player,nba,pos,slot,injury,gp,avg,mpg,l7_gp,l7_avg,l15_gp,l15_avg,l
 6,Patrick's Perfect Team,Paul George,BOS,SF/PF,SF,ACTIVE,27,35.9,30.6,3,39.3,6,39.7,10,33.0,95.7,4251
 6,Patrick's Perfect Team,Cedric Coward,MEM,SG/SF,BE,ACTIVE,34,35.2,29.7,3,27.0,7,29.7,13,34.2,86.7,4903027
 6,Patrick's Perfect Team,Amen Thompson,HOU,SG/SF,SG,ACTIVE,32,33.5,32.7,3,34.3,6,28.2,11,32.7,99.1,4684740
-6,Patrick's Perfect Team,Desmond Bane,ORL,SG/SF,G,ACTIVE,32,32.9,33.6,4,28.2,8,33.8,14,33.9,93.8,4066320
-6,Patrick's Perfect Team,Damian Lillard,POR,PG,UTIL,ACTIVE,19,31.7,29.8,1,43.0,1,43.0,1,43.0,87.7,6606
-6,Patrick's Perfect Team,RJ Barrett,TOR,SG/SF,UTIL,ACTIVE,24,31.6,33.7,3,40.3,7,30.7,10,27.9,80.3,4395625
-6,Patrick's Perfect Team,Cameron Boozer,MEM,PF,UTIL,ACTIVE,21,30.4,28.8,3,12.0,5,13.4,5,13.4,86.0,5041935
-6,Patrick's Perfect Team,Brandon Miller,CHA,SG/SF,BE,ACTIVE,31,29.8,31.9,4,32.5,8,31.1,14,31.1,86.9,4433287
-6,Patrick's Perfect Team,Alex Sarr,WAS,PF/C,F,DAY_TO_DAY,33,28.2,27.0,3,44.0,7,37.7,13,30.7,77.1,5160992
-6,Patrick's Perfect Team,Caleb Wilson,CHI,SF,BE,ACTIVE,13,27.7,28.5,3,10.3,3,10.3,3,10.3,78.4,5095151
-7,Red man,Victor Wembanyama,SAS,C,C,ACTIVE,32,66.8,31.7,3,62.0,6,57.2,12,64.1,100.0,5104157
+6,Patrick's Perfect Team,Desmond Bane,ORL,SG/SF,G,ACTIVE,32,32.9,33.6,4,28.2,8,33.8,14,33.9,93.9,4066320
+6,Patrick's Perfect Team,Damian Lillard,POR,PG,UTIL,ACTIVE,19,31.7,29.8,1,43.0,1,43.0,1,43.0,87.8,6606
+6,Patrick's Perfect Team,RJ Barrett,TOR,SG/SF,UTIL,ACTIVE,24,31.6,33.7,3,40.3,7,30.7,10,27.9,80.6,4395625
+6,Patrick's Perfect Team,Cameron Boozer,MEM,PF,UTIL,ACTIVE,21,30.4,28.8,3,12.0,5,13.4,5,13.4,85.8,5041935
+6,Patrick's Perfect Team,Brandon Miller,CHA,SG/SF,BE,ACTIVE,31,29.8,31.9,4,32.5,8,31.1,14,31.1,86.8,4433287
+6,Patrick's Perfect Team,Caleb Wilson,CHI,SF,BE,ACTIVE,13,27.7,28.5,3,10.3,3,10.3,3,10.3,78.2,5095151
+6,Patrick's Perfect Team,Alex Sarr,WAS,PF/C,F,ACTIVE,34,27.5,26.8,4,34.0,8,33.5,14,28.8,77.1,5160992
+7,Red man,Victor Wembanyama,SAS,C,C,ACTIVE,33,65.6,31.3,4,53.8,7,53.1,13,61.4,100.0,5104157
 7,Red man,Darius Acuff Jr.,SAC,PG,G,ACTIVE,32,37.5,36.3,3,30.7,7,35.9,12,37.2,95.4,5142620
 7,Red man,Jaden McDaniels,MIN,SF/PF,SF,ACTIVE,34,37.0,34.4,4,34.0,7,33.3,12,33.9,95.7,4431671
 7,Red man,LaMelo Ball,MIN,PG,PG,ACTIVE,28,35.9,29.7,4,30.8,7,36.7,9,40.4,98.9,4432816
+7,Red man,Dylan Harper,SAS,PG/SG,SG,ACTIVE,30,34.5,30.5,5,34.8,9,35.2,13,34.2,92.2,5037871
 7,Red man,Yaxel Lendeborg,GSW,SF/PF,BE,ACTIVE,34,34.4,32.3,4,36.5,8,33.8,13,34.3,96.9,5175737
-7,Red man,Dylan Harper,SAS,PG/SG,SG,ACTIVE,29,34.2,30.8,4,32.8,8,34.2,12,33.4,92.2,5037871
-7,Red man,Jarrett Allen,CLE,C,UTIL,ACTIVE,31,31.3,28.2,3,29.7,7,32.9,13,31.1,89.2,4066328
+7,Red man,Jarrett Allen,CLE,C,UTIL,DAY_TO_DAY,31,31.3,28.2,3,29.7,7,32.9,13,31.1,89.1,4066328
 7,Red man,Naz Reid,CHA,PF/C,UTIL,ACTIVE,32,31.0,33.4,3,46.3,7,44.4,13,33.3,91.2,4396971
-7,Red man,Jabari Smith Jr.,HOU,PF/C,BE,ACTIVE,32,30.3,31.7,3,33.7,5,28.0,10,28.0,83.4,4432639
-7,Red man,Darryn Peterson,UTA,PG/SG,IR,OUT,27,30.1,30.6,0,0,0,0,5,28.8,69.5,5041955
-7,Red man,Moussa Diabate,CHA,PF/C,UTIL,ACTIVE,27,29.7,29.4,2,28.5,5,22.8,11,28.2,52.3,4433249
-7,Red man,Christian Braun,DEN,SG/SF,F,ACTIVE,31,28.7,31.7,4,34.5,8,24.8,13,22.8,48.7,4431767
-7,Red man,Saddiq Bey,NOP,SF/PF,PF,ACTIVE,35,26.5,28.5,3,29.7,7,29.6,13,27.0,38.2,4397136
-7,Red man,Naji Marshall,DAL,SF/PF,BE,ACTIVE,27,21.6,22.3,2,25.0,5,20.4,10,18.2,7.2,4278594
+7,Red man,Jabari Smith Jr.,HOU,PF/C,BE,ACTIVE,32,30.3,31.7,3,33.7,5,28.0,10,28.0,83.5,4432639
+7,Red man,Darryn Peterson,UTA,PG/SG,IR,OUT,27,30.1,30.6,0,0,0,0,5,28.8,69.3,5041955
+7,Red man,Moussa Diabate,CHA,PF/C,UTIL,ACTIVE,27,29.7,29.4,2,28.5,5,22.8,11,28.2,52.2,4433249
+7,Red man,Christian Braun,DEN,SG/SF,F,ACTIVE,31,28.7,31.7,4,34.5,8,24.8,13,22.8,48.8,4431767
+7,Red man,Saddiq Bey,NOP,SF/PF,PF,DAY_TO_DAY,35,26.5,28.5,3,29.7,7,29.6,13,27.0,38.0,4397136
+7,Red man,Naji Marshall,DAL,SF/PF,BE,ACTIVE,27,21.6,22.3,2,25.0,5,20.4,10,18.2,8.2,4278594
 8,Alex's Astounding Team,Cooper Flagg,DAL,SF/PF,SF,DAY_TO_DAY,30,57.4,35.3,2,86.0,6,73.7,11,71.2,99.9,5041939
 8,Alex's Astounding Team,Shai Gilgeous-Alexander,OKC,PG,UTIL,ACTIVE,32,49.5,34.7,3,70.7,7,55.7,12,52.2,99.9,4278073
 8,Alex's Astounding Team,Austin Reaves,LAL,PG/SG,UTIL,ACTIVE,28,39.7,35.8,4,44.8,8,41.5,13,43.2,99.4,4066457
 8,Alex's Astounding Team,Bam Adebayo,MIA,PF/C,PF,ACTIVE,34,39.6,33.2,4,30.5,8,34.2,14,37.8,99.7,4066261
-8,Alex's Astounding Team,Walker Kessler,LAL,C,IR,OUT,32,38.1,31.8,3,36.3,7,36.1,12,37.6,95.8,4433136
+8,Alex's Astounding Team,Walker Kessler,LAL,C,IR,DAY_TO_DAY,32,38.1,31.8,3,36.3,7,36.1,12,37.6,95.7,4433136
 8,Alex's Astounding Team,Julius Randle,BKN,PF,F,ACTIVE,34,34.9,33.8,4,38.8,8,33.0,14,35.4,95.2,3064514
-8,Alex's Astounding Team,Domantas Sabonis,SAC,PF/C,BE,ACTIVE,31,33.8,30.4,3,32.3,7,35.1,12,29.2,98.7,3155942
+8,Alex's Astounding Team,Domantas Sabonis,SAC,PF/C,BE,ACTIVE,31,33.8,30.4,3,32.3,7,35.1,12,29.2,98.6,3155942
 8,Alex's Astounding Team,Nickeil Alexander-Walker,ATL,PG/SG,BE,ACTIVE,33,32.5,31.8,4,33.8,8,35.0,13,33.1,94.7,4278039
-8,Alex's Astounding Team,Anthony Black,ORL,PG/SG,PG,ACTIVE,29,31.6,31.3,4,31.8,8,30.6,14,30.7,67.2,4712849
-8,Alex's Astounding Team,Isaiah Joe,DET,SG,SG,ACTIVE,22,28.4,27.0,3,40.7,7,28.1,12,28.9,26.3,4395702
-8,Alex's Astounding Team,Jakob Poeltl,TOR,C,C,DAY_TO_DAY,28,27.5,26.1,3,32.3,4,29.0,10,31.2,41.9,3134908
-8,Alex's Astounding Team,Ryan Rollins,MIL,PG/SG,G,DAY_TO_DAY,31,26.6,26.2,1,13.0,5,35.6,11,29.6,52.8,4591725
-8,Alex's Astounding Team,Nic Claxton,CHI,C,BE,ACTIVE,23,22.2,22.7,3,29.7,7,27.0,13,22.8,37.5,4278067
+8,Alex's Astounding Team,Anthony Black,ORL,PG/SG,PG,ACTIVE,29,31.6,31.3,4,31.8,8,30.6,14,30.7,67.6,4712849
+8,Alex's Astounding Team,Isaiah Joe,DET,SG,SG,ACTIVE,22,28.4,27.0,3,40.7,7,28.1,12,28.9,27.4,4395702
+8,Alex's Astounding Team,Jakob Poeltl,TOR,C,C,OUT,28,27.5,26.1,3,32.3,4,29.0,10,31.2,41.6,3134908
+8,Alex's Astounding Team,Ryan Rollins,MIL,PG/SG,G,OUT,31,26.6,26.2,1,13.0,5,35.6,11,29.6,52.6,4591725
+8,Alex's Astounding Team,Nic Claxton,CHI,C,BE,ACTIVE,23,22.2,22.7,3,29.7,7,27.0,13,22.8,37.4,4278067
